@@ -1,0 +1,23 @@
+Prompt Workbench 1.1.1 community modification
+
+Prompt Optimizer 2.11.9
+Copyright (C) 2025 linshenkx. AGPL-3.0-only.
+https://github.com/linshenkx/prompt-optimizer/tree/v2.11.9
+License: LICENSE-AGPL-3.0.txt. Corresponding source and modifications: 对应源码.zip.
+Modified on 2026-11-13: Codex project context, drafting/review/research, subscription bridge, usage reporting, UI, independent distribution.
+Modified on 2026-11-14 (1.1.1): redesigned workbench UI, return-to-Codex links, prompt history, custom intent buttons, writing preferences, pinned/recent chats, progress alerts, reasoning effort, migrated-record reading, single-instance lock, English interface.
+
+Electron and Chromium runtime from the original Windows x64 distribution.
+Licenses: LICENSE.electron.txt and LICENSES.chromium.html.
+
+CPython 3.14.10 official Windows x64 embeddable distribution.
+https://www.python.org/downloads/release/python-31410/
+License and bundled component notices: resources/python/LICENSE.txt.
+
+OpenAI Codex CLI 0.166.0 official Windows x64 binary, unmodified.
+https://github.com/openai/codex/tree/rust-v0.166.0
+Apache-2.0 license and notices: resources/codex/LICENSE and resources/codex/NOTICE.
+This package uses the CLI for text-only requests and login; optional shell, code-mode and voice components are not included or enabled.
+
+Inno Setup 7.1.1 generated this installer. https://jrsoftware.org/
+No affiliation or endorsement by OpenAI, Python, Electron or the upstream Prompt Optimizer authors is implied.

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/modifications/app.project-context.asar
+/modifications/patched-*
+/modifications/release-build/
+/modifications/release-tools/
+/modifications/分享给别人/
+.env
+.env.*
+*.log

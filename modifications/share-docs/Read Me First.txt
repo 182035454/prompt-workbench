@@ -1,0 +1,44 @@
+Prompt Workbench 1.1.1 · Windows community edition (English)
+
+This is a community modification of Prompt Optimizer 2.11.9. It turns your project, your Codex chats and your specific concern into a prompt you can keep editing before you send it. It is not an official client from OpenAI or from the original authors.
+
+1. Getting started
+1. After installing, open "Prompt Workbench". The runtime is included; you do not need to install Python or Node.js.
+2. Click the sign-in status button at the top right (it shows "Codex signed in" or "Codex not signed in"):
+   · Codex subscription: click "Open the official sign-in window", sign in with your own ChatGPT account in the browser, then click "Check sign-in". An existing local Codex CLI sign-in is reused. Your account decides your limits and which models are available.
+   · API: open "API model manager", add or edit the endpoint, API key and model, then enable and save. Close the model manager, click back to the workbench at the bottom left, and choose "API model" in the generation settings at the top. Each provider bills its API separately.
+3. Pick a local Codex chat on the left; chats are grouped by project. The chat must have been opened in the Codex desktop app on this computer so that a local text record exists. Signing in does not download all of your cloud chats. By default the list shows only chats with a local record; untick "Only chats with a local record" to see all of them.
+4. Click "Linked chats / sources" above the editor to pick up to 3 reference chats from any project and up to 4 public web links. Save, then draft. Only the chats you tick are read; the latest progress and the messages relevant to this round are kept first, and long records are trimmed and marked.
+5. Type your concern, for example "The clipping still isn't fixed", and click "Check & draft". You can also click one of the buttons under the input ("Not fixed", "Next step", "Verify first" and so on) to draft in that direction. The app reads the record, checks the evidence, looks up sources and then offers a draft. Press Tab to accept it, keep editing, then generate the full prompt.
+6. Click "Copy & return to Codex": the app copies the result and opens the same chat in the Codex desktop app. Short prompts are placed in the input box; for long ones, press Ctrl+V to paste. The app never sends anything for you and never runs the project task itself. Each chat keeps its last 5 full prompts under "History" below the result, where you can copy or restore them.
+
+2. Using it without a Codex chat
+Click the settings icon at the top right (Project profiles & settings), create a profile, fill in the background and constraints, and paste the relevant text into "Chat read this round", or import a text file. Then draft with your own API or Codex sign-in.
+
+3. Language
+The interface is in English. To switch to Chinese, open settings, go to Appearance and change "界面语言 / Language". The window reloads once; drafts and profiles are kept. Drafts and generated prompts follow the interface language.
+
+4. Sync and usage
+Once a chat is selected, the app checks its local record every 15 seconds and syncs new progress from Codex automatically without touching your draft; the sync time appears under the title. While a draft or prompt is being generated, syncing waits for that run to finish. You can also click the sync button to read it right away, or turn auto-sync off in settings. This is not cross-device sync.
+The token usage shown is what the API actually returned. It is not your remaining subscription quota or an exact cost.
+"Check and draft automatically" is off by default, so nothing is requested until you click; you can turn it on in settings.
+Automatic research prefers the built-in official documentation sources, and it can also read the text of public HTTPS pages you add yourself. Links that fail are listed; the app never pretends it found something. Pages that need sign-in, block bots, load content with scripts or are not text may not be readable.
+Images, videos and screenshots in a chat are not read. A text check is not a visual or runtime check.
+
+5. Data and connections
+This installer contains no API keys, sign-in credentials, chat records, project profiles or drafts from the person who shared it.
+When you ask for a generation, your request, the main chat and the relevant parts of any reference chats you ticked are sent to the model service you chose. Research visits a search engine and official documentation sites. Do not submit content you are not allowed to share with that service.
+Project profiles and API settings are stored in your own account under %APPDATA%\PromptWorkbench. Codex sign-in reuses the official CLI's local credential folder; credentials are never copied into the app. Signing in officially updates the account used by the local CLI.
+This edition does not download or install updates from the original update service. Ask the person who shared it for a new installer.
+
+6. Requirements
+Windows 10/11 x64. Running the x64 build under emulation on ARM Windows has not been tested. This installer does not run on macOS or Linux.
+Generating and research need a network connection. The installer is not code-signed, so Windows may show "Unknown publisher"; compare the checksum provided by the person who shared it. You do not need to turn off your security software.
+Clean-profile launch and installation were tested on one Windows machine, which does not mean it has been verified on every computer or account.
+
+7. Open source
+Based on v2.11.9 of https://github.com/linshenkx/prompt-optimizer, keeping the original attribution and the AGPL-3.0-only license.
+Modified on 2026-11-13: project and chat context, evidence review and source reading, subscription calls, token usage display, draft editing, standalone distribution and installer.
+1.1.1 (2026-11-14): redesigned workbench (light/dark themes, generation settings panel, reading view for the full prompt); copy & return to Codex, full prompt history, customizable quick draft buttons, writing preferences, pinned and recently active chats, automatic sync of new progress, reasoning effort, stop button; reads chat records from migrated folders; keeps drafting when no web source could be read; only one instance runs at a time; English interface.
+The full upstream source, the modified files and the build instructions are in "Corresponding Source.zip" in the installation folder. Keep this file and the license when you redistribute the app.
+Licenses of other components are in THIRD-PARTY-NOTICES.txt.

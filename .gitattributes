@@ -1,0 +1,3 @@
+# Preserve the distributed source bytes, including the original patch inputs.
+* -text
+*.zip binary
